@@ -339,3 +339,159 @@ footer p {
         transform: none;
     }
 }
+
+.page-header {
+    padding: 90px 0;
+}
+
+.page-header h1 {
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.page-header h1 span {
+    color: var(--orange);
+}
+
+.education-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 25px 0;
+    border-bottom: 1px solid var(--border-colour);
+}
+
+.education-item:last-child {
+    border-bottom: none;
+}
+
+.education-item > i {
+    color: var(--orange);
+    font-size: 2rem;
+}
+
+.education-item h3 {
+    font-size: 1.4rem;
+    margin: 10px 0;
+}
+
+.education-item h4 {
+    color: var(--muted-text);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.education-item p {
+    margin-bottom: 0;
+}
+
+.date-label {
+    display: block;
+    color: var(--orange);
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.skill-card,
+.transferable-card,
+.experience-card,
+.certificate-card {
+    background-color: var(--card-background);
+    border: 1px solid var(--border-colour);
+    border-radius: 12px;
+    padding: 25px;
+    transition: border-color 0.25s ease,
+                transform 0.25s ease;
+}
+
+.skill-card:hover,
+.transferable-card:hover,
+.certificate-card:hover {
+    border-color: var(--orange);
+    transform: translateY(-5px);
+}
+
+.skill-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.skill-card > i,
+.transferable-card > i,
+.experience-card > i,
+.certificate-card > i {
+    display: inline-block;
+    color: var(--orange);
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.skill-card h3,
+.transferable-card h3,
+.experience-card h3,
+.certificate-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+.experience-card h4,
+.certificate-card h4 {
+    color: var(--muted-text);
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.transferable-card p,
+.experience-card p:last-child,
+.certificate-card p {
+    margin-bottom: 0;
+}
+
+.skill-card .project-link {
+    margin-top: auto;
+    font-size: 0.9rem;
+}
+
+.skill-card .project-link i {
+    font-size: 0.9rem;
+    margin-left: 5px;
+}
+
+@media (max-width: 576px) {
+
+    .page-header {
+        padding: 60px 0;
+    }
+
+    .education-item {
+        gap: 15px;
+    }
+
+    .education-item > i {
+        font-size: 1.5rem;
+    }
+
+    .education-item h3 {
+        font-size: 1.2rem;
+    }
+
+    .skill-card,
+    .transferable-card,
+    .experience-card,
+    .certificate-card {
+        padding: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .skill-card:hover,
+    .transferable-card:hover,
+    .certificate-card:hover {
+        transform: none;
+    }
+}
