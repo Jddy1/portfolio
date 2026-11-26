@@ -269,7 +269,76 @@ footer p {
     display: block;
 }
 
+#backToTop:hover {
+    background-color: var(--orange-hover);
+}
 
+@media (max-width: 991px) {
+
+    .navbar .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .hero-section {
+        text-align: center;
+        padding: 60px 0;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-section .d-flex,
+    .hero-section .social-links {
+        justify-content: center;
+    }
+
+    .section-padding {
+        padding: 60px 0;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+
+    .hero-section h2 {
+        font-size: 1.3rem;
+    }
+
+    .section-title {
+        font-size: 1.7rem;
+    }
+
+    .social-links {
+        gap: 15px;
+    }
+
+    .project-card {
+        padding: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+    }
+
+    .project-card:hover {
+        transform: none;
+    }
+}
 
 
 
