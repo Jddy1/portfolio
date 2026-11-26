@@ -123,6 +123,39 @@ button:focus-visible
     font-size: 1.1rem;
 }
 
+.btn-orange {
+    background-color: var(--orange);
+    color: var(--background);
+    border: 2px solid var(--orange);
+    border-radius: 6px;
+    padding: 11px 24px;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+.btn-orange:hover,
+.btn-orange:focus-visible {
+    background-color: var(--orange-hover);
+    border-color: var(--orange-hover);
+    color: var(--background);
+}
+
+.btn-outline-orange {
+    color: var(--orange);
+    border: 2px solid var(--orange);
+    border-radius: 6px;
+    padding: 11px 24px;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+.btn-outline-orange:hover,
+.btn-outline-orange:focus-visible {
+    background-color: var(--orange);
+    color: var(--background);
+}
+
+
 
 
 
