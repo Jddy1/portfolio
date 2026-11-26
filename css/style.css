@@ -1,4 +1,5 @@
-:root {
+:root 
+{
     --background: #141414;
     --secondary-background: #1d1d1d;
     --card-background: #252525;
@@ -9,15 +10,130 @@
     --border-colour: #393939;
 }
 
-h1, h2, h3, h4 {
+html 
+{
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body 
+{
+    background-color: var(--background);
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+    margin: 0;
+}
+
+h1, h2, h3, h4 
+{
     font-weight: 700;
     line-height: 1.3;
 }
 
-p {
+p 
+{
     color: var(--muted-text);
 }
 
-a {
+a 
+{
     text-decoration: none;
 }
+
+a:focus-visible,
+button:focus-visible 
+{
+    outline: 3px solid var(--orange);
+    outline-offset: 4px;
+}
+
+.navbar 
+{
+    background-color: var(--background);
+    border-bottom: 1px solid var(--border-colour);
+    padding: 15px 0;
+}
+
+.navbar-brand 
+{
+    color: var(--white);
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.navbar-brand span 
+{
+    color: var(--orange);
+}
+
+.navbar .nav-link 
+{
+    color: var(--muted-text);
+    font-weight: 600;
+    margin-left: 25px;
+    transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active 
+{
+    color: var(--orange);
+}
+
+.hero-section 
+{
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 90px 0;
+}
+
+.intro-label,
+.technology-label 
+{
+    color: var(--orange);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero-section h1 
+{
+    font-size: clamp(3rem, 7vw, 5rem);
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.hero-section h1 span 
+{
+    color: var(--orange);
+}
+
+.hero-section h2 
+{
+    color: var(--orange);
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+}
+
+.hero-description 
+{
+    max-width: 650px;
+    font-size: 1.1rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
